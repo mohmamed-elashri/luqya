@@ -1,0 +1,23 @@
+{
+  "routes": [
+    { "path": "/", "title": "Lost & Found Pro — لوحة المتابعة" },
+    { "path": "/lost", "title": "المفقودات" },
+    { "path": "/new/lost", "title": "إبلاغ عن غرض مفقود" },
+    { "path": "/new/found", "title": "إبلاغ عن غرض معثور عليه" },
+    { "path": "/found", "title": "المعثرات" },
+    { "path": "/matching", "title": "المطابقات الذكية" },
+    { "path": "/search", "title": "البحث والتصفية" },
+    { "path": "/claims", "title": "طلبات الاستلام" },
+    { "path": "/notifications", "title": "الإشعارات" },
+    { "path": "/my-reports", "title": "بلاغاتي" },
+    { "path": "/map", "title": "الخريطة" },
+    { "path": "/analytics", "title": "التحليلات" },
+    { "path": "/algorithms", "title": "شرح الخوارزميات" },
+    { "path": "/admin", "title": "الإدارة" },
+    { "path": "/settings", "title": "الإعدادات" },
+    { "path": "/reports/:id", "title": "تفاصيل البلاغ" },
+    { "path": "/welcome", "title": "Splash — لُقيا" },
+    { "path": "/login", "title": "تسجيل الدخول" },
+    { "path": "/register", "title": "إنشاء حساب" }
+  ]
+}
